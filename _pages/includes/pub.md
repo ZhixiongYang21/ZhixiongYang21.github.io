@@ -149,6 +149,7 @@
       <p class="publication-authors"><strong>Zhixiong Yang</strong>, Jingyuan Xia<sup>*</sup>, Yuxin Zhao, Shengxi Li, Shuanghui Zhang, Zhen Liu, Yaowen Fu, Weidong Jiang, Yongxiang Liu</p>
       <p class="publication-venue">IEEE Transactions on Pattern Analysis and Machine Intelligence <strong class="publication-venue-code">(TPAMI)</strong>, 2026</p>
       <div class="publication-links">
+        <a href="https://ieeexplore.ieee.org/abstract/document/11755446">Paper</a>
         <a href="https://github.com/XYLGroup/EM-LVNet">Code</a>
       </div>
     </div>
