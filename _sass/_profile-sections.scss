@@ -263,10 +263,6 @@
       border-bottom: 0;
     }
 
-    .record-item:first-child {
-      grid-column: 1 / -1;
-      grid-template-columns: 5.25rem minmax(0, 1fr);
-    }
 
     .record-detail {
       display: block;
