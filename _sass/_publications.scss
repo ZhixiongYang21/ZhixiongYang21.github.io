@@ -156,6 +156,17 @@
   font-style: normal;
 }
 
+.publication-trophy {
+  display: inline-block;
+  width: 1.1em;
+  height: 1.1em;
+  margin-left: 0.22em;
+  vertical-align: -0.15em;
+  color: #b48a2c;
+
+  svg { display: block; width: 100%; height: 100%; }
+}
+
 .publication-award {
   color: #8a4b3b;
   font-style: normal;
