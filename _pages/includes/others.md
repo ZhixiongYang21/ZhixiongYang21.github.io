@@ -16,6 +16,18 @@
   <h2 class="profile-subheading">Selected Activities</h2>
   <ul class="record-list record-list--activities">
     <li class="record-item">
+      <time class="record-date" datetime="2026-12-01">2026.12.01</time>
+      <div class="record-content">CSIG 第25期学生会员分享论坛 · 线上报告</div>
+    </li>
+    <li class="record-item">
+      <time class="record-date" datetime="2026-09">2026.09</time>
+      <div class="record-content">底层视觉社区 Talk 第6期 · 线上报告 <span class="record-detail">从退化建模到统计优化——无监督盲图像复原</span></div>
+    </li>
+    <li class="record-item">
+      <time class="record-date" datetime="2026-08">2026.08</time>
+      <div class="record-content">PRCV 2026 · 优秀海报、人气海报</div>
+    </li>
+    <li class="record-item">
       <time class="record-date" datetime="2025-05">2025.05</time>
       <div class="record-content">第二届空间信息技术大会 · 优秀学生报告 · 成都<a class="record-link" href="https://mp.weixin.qq.com/s/xC-WvnnekBTgBUcVa958-g">Details</a></div>
     </li>

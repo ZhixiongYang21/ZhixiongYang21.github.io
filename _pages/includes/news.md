@@ -4,8 +4,28 @@
 
   <ul class="news-list">
     <li class="news-item">
+      <time class="news-date" datetime="2026-12">2026.12</time>
+      <span class="news-text">Gave an online talk at the <strong>25th CSIG Student Member Sharing Forum</strong> on December 1.</span>
+    </li>
+    <li class="news-item">
+      <time class="news-date" datetime="2026-11">2026.11</time>
+      <span class="news-text">BKSR was selected as an <strong>ESI Highly Cited Paper / Hot Paper (Top 0.1%)!</strong></span>
+    </li>
+    <li class="news-item">
+      <time class="news-date" datetime="2026-11">2026.11</time>
+      <span class="news-text">Received the <strong>National Scholarship (Ph.D)!</strong></span>
+    </li>
+    <li class="news-item">
       <time class="news-date" datetime="2026-10">2026.10</time>
       <span class="news-text">EM-LVNet was accepted by <strong>Trans.PAMI!</strong></span>
+    </li>
+    <li class="news-item">
+      <time class="news-date" datetime="2026-09">2026.09</time>
+      <span class="news-text">Gave an online talk on unsupervised blind image restoration at the <strong>Low-Level Vision Community (Talk #6).</strong></span>
+    </li>
+    <li class="news-item">
+      <time class="news-date" datetime="2026-08">2026.08</time>
+      <span class="news-text">Received the <strong>Excellent Poster Award and Popular Poster Award</strong> at PRCV 2026!</span>
     </li>
     <li class="news-item">
       <time class="news-date" datetime="2026-07">2026.07</time>

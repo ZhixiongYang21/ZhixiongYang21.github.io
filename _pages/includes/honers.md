@@ -4,6 +4,14 @@
 
   <ul class="record-list record-list--honors">
     <li class="record-item">
+      <time class="record-date" datetime="2026-11">2026.11</time>
+      <div class="record-content">National Scholarship (Ph.D) <strong class="record-detail">国家奖学金</strong></div>
+    </li>
+    <li class="record-item">
+      <time class="record-date" datetime="2026-08">2026.08</time>
+      <div class="record-content">PRCV 2026 <strong class="record-detail">Excellent Poster Award &amp; Popular Poster Award · 优秀海报、人气海报</strong></div>
+    </li>
+    <li class="record-item">
       <time class="record-date" datetime="2026-04">2026.04</time>
       <div class="record-content">博士科研成果服务一线事迹荣登《<strong>解放军报</strong>》<a class="record-link" href="https://mp.weixin.qq.com/s/UwW-D55cifAa-e0Dl3klJw">Details</a></div>
     </li>
