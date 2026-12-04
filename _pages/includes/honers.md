@@ -5,27 +5,31 @@
   <ul class="record-list record-list--honors">
     <li class="record-item">
       <time class="record-date" datetime="2026-11">2026.11</time>
-      <div class="record-content">National Scholarship (Ph.D) <strong class="record-detail">国家奖学金</strong></div>
-    </li>
-    <li class="record-item">
-      <time class="record-date" datetime="2026-08">2026.08</time>
-      <div class="record-content">PRCV 2026 <strong class="record-detail">Excellent Poster Award &amp; Popular Poster Award · 优秀海报、人气海报</strong></div>
+      <div class="record-content">National Scholarship (Ph.D) <strong class="record-detail">国家奖学金（博士研究生）</strong></div>
     </li>
     <li class="record-item">
       <time class="record-date" datetime="2026-04">2026.04</time>
       <div class="record-content">博士科研成果服务一线事迹荣登《<strong>解放军报</strong>》<a class="record-link" href="https://mp.weixin.qq.com/s/UwW-D55cifAa-e0Dl3klJw">Details</a></div>
     </li>
     <li class="record-item">
-      <time class="record-date" datetime="2025-10">2025.10</time>
-      <div class="record-content">School Level Outstanding Student <span class="record-detail">Top 10% · 校级优秀学员</span></div>
+      <time class="record-date" datetime="2025-12">2025.12</time>
+      <div class="record-content">School-level Outstanding Student <span class="record-detail">Top 10% · 2025年度校级优秀学员</span></div>
+    </li>
+    <li class="record-item">
+      <time class="record-date" datetime="2024-12">2024.12</time>
+      <div class="record-content">School-level Outstanding Student <span class="record-detail">2024年度校级优秀学员</span></div>
     </li>
     <li class="record-item">
       <time class="record-date" datetime="2024-10">2024.10</time>
-      <div class="record-content">National Scholarship (Ph.D) <strong class="record-detail">Top 1% · 国家奖学金</strong></div>
+      <div class="record-content">National Scholarship (Ph.D) <strong class="record-detail">Top 1% · 国家奖学金（博士研究生）</strong></div>
     </li>
     <li class="record-item">
       <time class="record-date" datetime="2023-10">2023.10</time>
       <div class="record-content">School-level First-Class Scholarship (Ph.D) <span class="record-detail">Top 10% · 校级一等奖学金</span></div>
+    </li>
+    <li class="record-item">
+      <time class="record-date" datetime="2023-06">2023.06</time>
+      <div class="record-content">School-level Outstanding Student <span class="record-detail">2022年度校级优秀学员</span></div>
     </li>
     <li class="record-item">
       <time class="record-date" datetime="2022-10">2022.10</time>

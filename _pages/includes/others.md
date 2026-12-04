@@ -17,7 +17,7 @@
   <ul class="record-list record-list--activities">
     <li class="record-item">
       <time class="record-date" datetime="2026-12-01">2026.12.01</time>
-      <div class="record-content">CSIG 第25期学生会员分享论坛 · 线上报告</div>
+      <div class="record-content">中国图象图形学学会（CSIG）第25期学生会员分享论坛 · 线上报告<a class="record-link" href="https://mp.weixin.qq.com/s/zvku8_0tSihOoB9hkVcGZw">Details</a></div>
     </li>
     <li class="record-item">
       <time class="record-date" datetime="2026-09">2026.09</time>
@@ -25,7 +25,7 @@
     </li>
     <li class="record-item">
       <time class="record-date" datetime="2026-08">2026.08</time>
-      <div class="record-content">PRCV 2026 · 优秀海报、人气海报</div>
+      <div class="record-content">第九届中国模式识别与计算机视觉大会（PRCV 2026）· 优秀海报、人气海报<a class="record-link" href="https://mp.weixin.qq.com/s/X2u84Ai3rjL1LccUl_D2mQ">Details</a></div>
     </li>
     <li class="record-item">
       <time class="record-date" datetime="2025-05">2025.05</time>

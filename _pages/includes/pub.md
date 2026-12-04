@@ -15,7 +15,7 @@
       </a>
     </div>
     <div class="publication-body">
-      <h3 class="publication-title">Blind Super-Resolution via Meta-Learning and Markov Chain Monte Carlo Simulation</h3>
+      <h3 class="publication-title">Blind Super-Resolution via Meta-Learning and Markov Chain Monte Carlo Simulation <span class="publication-trophy" role="img" aria-label="ESI Highly Cited Paper and Hot Paper" title="ESI Highly Cited Paper · Hot Paper (Top 0.1%)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 3h10v5c0 4-2 6-5 6s-5-2-5-6V3Z" fill="currentColor"/><path d="M7 5H4v3c0 3 2 4 5 4M17 5h3v3c0 3-2 4-5 4M12 14v5M8 21h8M9 19h6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M9 5v3" stroke="#fff2c8" stroke-width="1.5" stroke-linecap="round"/></svg></span></h3>
       <p class="publication-authors">Jingyuan Xia<sup>&dagger;</sup>, <strong>Zhixiong Yang<sup>&dagger;,*</sup></strong>, Shengxi Li, Shuanghui Zhang<sup>*</sup>, Yaowen Fu, Deniz Gündüz, Xiang Li</p>
       <p class="publication-venue">IEEE Transactions on Pattern Analysis and Machine Intelligence <strong class="publication-venue-code">(TPAMI)</strong>, 2024 · <span class="publication-award">Highly Cited Paper / Hot Paper</span></p>
       <div class="publication-links">
