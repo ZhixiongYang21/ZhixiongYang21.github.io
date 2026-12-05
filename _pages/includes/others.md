@@ -16,12 +16,12 @@
   <h2 class="profile-subheading">Selected Activities</h2>
   <ul class="record-list record-list--activities">
     <li class="record-item">
-      <time class="record-date" datetime="2026-12-01">2026.12.01</time>
+      <time class="record-date" datetime="2026-12">2026.12</time>
       <div class="record-content">中国图象图形学学会（CSIG）第25期学生会员分享论坛 · 线上报告<a class="record-link" href="https://mp.weixin.qq.com/s/zvku8_0tSihOoB9hkVcGZw">Details</a></div>
     </li>
     <li class="record-item">
       <time class="record-date" datetime="2026-09">2026.09</time>
-      <div class="record-content">底层视觉社区 Talk 第6期 · 线上报告 <span class="record-detail">从退化建模到统计优化——无监督盲图像复原</span></div>
+      <div class="record-content">底层视觉社区 Talk 第6期 · 线上报告 <span class="record-detail">从退化建模到统计优化——无监督盲图像复原</span><a class="record-link" href="https://mp.weixin.qq.com/s/vQU5qQ0LribwY0cLX5HzMw">Details</a></div>
     </li>
     <li class="record-item">
       <time class="record-date" datetime="2026-08">2026.08</time>
