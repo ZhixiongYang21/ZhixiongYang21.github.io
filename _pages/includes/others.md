@@ -20,12 +20,12 @@
       <div class="record-content">中国图象图形学学会（CSIG）第25期学生会员分享论坛 · 线上报告<a class="record-link" href="https://mp.weixin.qq.com/s/zvku8_0tSihOoB9hkVcGZw">Details</a></div>
     </li>
     <li class="record-item">
-      <time class="record-date" datetime="2026-09">2026.09</time>
-      <div class="record-content">底层视觉社区 Talk 第6期 · 线上报告 <span class="record-detail">从退化建模到统计优化——无监督盲图像复原</span><a class="record-link" href="https://mp.weixin.qq.com/s/vQU5qQ0LribwY0cLX5HzMw">Details</a></div>
+      <time class="record-date" datetime="2026-10">2026.10</time>
+      <div class="record-content">中国电子学会优博论坛（2026）· 优秀海报、人气海报 · 成都<a class="record-link" href="https://mp.weixin.qq.com/s/Zx0w6_n_8988nGfEsl7nNg">Details</a></div>
     </li>
     <li class="record-item">
-      <time class="record-date" datetime="2026-08">2026.08</time>
-      <div class="record-content">第九届中国模式识别与计算机视觉大会（PRCV 2026）· 优秀海报、人气海报<a class="record-link" href="https://mp.weixin.qq.com/s/X2u84Ai3rjL1LccUl_D2mQ">Details</a></div>
+      <time class="record-date" datetime="2026-09">2026.09</time>
+      <div class="record-content">底层视觉社区 Talk 第6期 · 线上报告 <span class="record-detail">从退化建模到统计优化——无监督盲图像复原</span><a class="record-link" href="https://mp.weixin.qq.com/s/vQU5qQ0LribwY0cLX5HzMw">Details</a></div>
     </li>
     <li class="record-item">
       <time class="record-date" datetime="2025-05">2025.05</time>
