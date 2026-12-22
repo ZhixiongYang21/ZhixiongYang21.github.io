@@ -12,11 +12,11 @@
 </li>
 <li class="record-item">
 <time class="record-date" datetime="2025-12">2025.12</time>
-<div class="record-content">School-level Outstanding Student  <span class="record-detail">Top 10% · 2025年度校级优秀学员</span></div>
+<div class="record-content">School-level Outstanding Student  <span class="record-detail">Top 2% · 2025年度校级优秀学员</span></div>
 </li>
 <li class="record-item">
 <time class="record-date" datetime="2024-12">2024.12</time>
-<div class="record-content">School-level Outstanding Student  <span class="record-detail">Top 10% · 2024年度校级优秀学员</span></div>
+<div class="record-content">School-level Outstanding Student  <span class="record-detail">Top 2% · 2024年度校级优秀学员</span></div>
 </li>
 <li class="record-item">
 <time class="record-date" datetime="2024-10">2024.10</time>
@@ -24,15 +24,15 @@
 </li>
 <li class="record-item">
 <time class="record-date" datetime="2023-10">2023.10</time>
-<div class="record-content">School-level First-Class Scholarship (Ph.D)  <span class="record-detail">Top 10% · 校级一等奖学金</span></div>
+<div class="record-content">School-level First-Class Scholarship (Ph.D)  <span class="record-detail">Top 2% · 校级一等奖学金</span></div>
 </li>
 <li class="record-item">
 <time class="record-date" datetime="2023-06">2023.06</time>
-<div class="record-content">School-level Outstanding Student  <span class="record-detail">Top 10% · 2022年度校级优秀学员</span></div>
+<div class="record-content">School-level Outstanding Student  <span class="record-detail">Top 2% · 2022年度校级优秀学员</span></div>
 </li>
 <li class="record-item">
 <time class="record-date" datetime="2022-10">2022.10</time>
-<div class="record-content">School-level First-Class Scholarship (Master)  <span class="record-detail">Top 10% · 校级一等奖学金</span></div>
+<div class="record-content">School-level First-Class Scholarship (Master)  <span class="record-detail">Top 2% · 校级一等奖学金</span></div>
 </li>
 <li class="record-item">
 <time class="record-date" datetime="2021-06">2021.06</time>
